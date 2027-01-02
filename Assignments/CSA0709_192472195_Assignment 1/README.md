@@ -1,4 +1,4 @@
-# CSA07 Assignment 1
+# CSA0709 Assignment 1
 Name: B. Charan Kumar Reddy | Register number: 192472195
 
 - Task_A4: `python subnet_check.py` (tests print True, False, True)
